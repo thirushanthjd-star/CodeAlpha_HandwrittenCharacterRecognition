@@ -1,0 +1,19 @@
+{
+    "architecture": "CRNN_BiLSTM_CTC",
+    "dataset": "IAM Handwriting Database 3.0",
+    "training_samples": 77270,
+    "validation_samples": 9275,
+    "batch_size": 4,
+    "maximum_epochs": 30,
+    "learning_rate": 0.0001,
+    "gradient_clip_norm": 5.0,
+    "lstm_units": 128,
+    "number_of_characters": 78,
+    "number_of_output_classes": 79,
+    "ctc_blank_index": 0,
+    "random_seed": 42,
+    "early_stopping_patience": 8,
+    "lr_reduction_patience": 3,
+    "lr_reduction_factor": 0.5,
+    "minimum_learning_rate": 1e-06
+}

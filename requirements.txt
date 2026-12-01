@@ -1,0 +1,12 @@
+
+tensorflow==2.21.0
+streamlit
+streamlit-drawable-canvas
+numpy
+pandas
+pillow
+matplotlib
+seaborn
+scikit-learn
+jupyter
+tensorflow-datasets

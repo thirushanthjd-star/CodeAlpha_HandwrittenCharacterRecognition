@@ -1,0 +1,43 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+app.py.backup
+
+# Datasets and backups
+data/
+baseline_backup/
+
+# Training checkpoints and duplicate models
+models/word_recognition/checkpoints/
+models/final_model.keras
+models/word_recognition/last_word_crnn.keras
+
+# Temporary result images
+results/latest_processed_image.png
+results/processed_user_image.png
+results/sample_user_image.png
+results/*_samples.png
+
+pages/Model_Information.py.disabled

@@ -1,0 +1,9 @@
+{
+    "test_loss": 0.3602227568626404,
+    "test_accuracy": 0.8749000627562906,
+    "macro_precision": 0.8048400582359709,
+    "macro_recall": 0.7520502175934416,
+    "macro_f1_score": 0.7582390257275333,
+    "number_of_classes": 62,
+    "test_images": 116323
+}

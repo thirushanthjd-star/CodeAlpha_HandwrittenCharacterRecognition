@@ -1,0 +1,14 @@
+{
+    "model": "best_word_crnn.keras",
+    "dataset": "IAM Handwriting Database",
+    "evaluation_split": "Writer-independent test set",
+    "test_samples": 9909,
+    "correct_words": 6656,
+    "incorrect_words": 3253,
+    "character_errors": 5743,
+    "reference_characters": 40166,
+    "character_error_rate": 0.14298162625105812,
+    "word_error_rate": 0.3282874154808759,
+    "exact_word_accuracy": 0.6717125845191241,
+    "batch_size": 4
+}

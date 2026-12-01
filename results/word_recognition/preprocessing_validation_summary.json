@@ -1,0 +1,22 @@
+{
+    "dataset": "IAM Handwriting Database",
+    "evaluation_split": "Writer-independent validation subset",
+    "sample_size": 256,
+    "random_state": 42,
+    "training_preprocessing": {
+        "samples": 256,
+        "correct_words": 159,
+        "incorrect_words": 97,
+        "character_error_rate": 0.16601178781925344,
+        "exact_word_accuracy": 0.62109375
+    },
+    "current_inference_preprocessing": {
+        "samples": 256,
+        "correct_words": 159,
+        "incorrect_words": 97,
+        "character_error_rate": 0.16601178781925344,
+        "exact_word_accuracy": 0.62109375
+    },
+    "different_predictions": 0,
+    "identical_prediction_count": 256
+}
